@@ -1,19 +1,19 @@
 {
   "stable": null,
   "nightly": {
-    "sequence": 6,
-    "date": "2026-11-20",
+    "sequence": 7,
+    "date": "2026-12-03",
     "x86_64-linux": {
-      "url": "https://releases.super.engineering/linux/nightly/e7a1b73593ca60ce5e6349d15afcd5e21b081064/super-engineering-nightly-e7a1b735-linux-x86_64.tar.gz",
-      "hash": "sha256-h05Otiy+0voitNtTcJlaeTREBhi1FHm/6Xtl9YsYxRk=",
-      "commit": "e7a1b73593ca60ce5e6349d15afcd5e21b081064",
-      "version": "e7a1b73593ca60ce5e6349d15afcd5e21b081064"
+      "url": "https://releases.super.engineering/linux/nightly/107c091fa03f399ad85a567ef5c93883351b1e13/super-engineering-nightly-107c091f-linux-x86_64.tar.gz",
+      "hash": "sha256-CyOdNp2t3kBiAmjLNMDdHiSOocyGTE6HEkjhwChZXqE=",
+      "commit": "107c091fa03f399ad85a567ef5c93883351b1e13",
+      "version": "107c091fa03f399ad85a567ef5c93883351b1e13"
     },
     "aarch64-linux": {
-      "url": "https://releases.super.engineering/linux/nightly/e7a1b73593ca60ce5e6349d15afcd5e21b081064/super-engineering-nightly-e7a1b735-linux-aarch64.tar.gz",
-      "hash": "sha256-fk9x2aYnMf3D8oNajOlDVHt8p07OEcYEErDr8GKwLWc=",
-      "commit": "e7a1b73593ca60ce5e6349d15afcd5e21b081064",
-      "version": "e7a1b73593ca60ce5e6349d15afcd5e21b081064"
+      "url": "https://releases.super.engineering/linux/nightly/107c091fa03f399ad85a567ef5c93883351b1e13/super-engineering-nightly-107c091f-linux-aarch64.tar.gz",
+      "hash": "sha256-RAGDj1L1KTWrn2JtU7tBNwzVhetdyv1kM+nU1/bnAtE=",
+      "commit": "107c091fa03f399ad85a567ef5c93883351b1e13",
+      "version": "107c091fa03f399ad85a567ef5c93883351b1e13"
     }
   }
 }
